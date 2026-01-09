@@ -1,0 +1,27 @@
+tests create/analyze:
+  run scripts
+  check 3seq-random
+  note if cover range 1-3
+todo:
+  redo params + redo progressions:
+    "<first_sequence>,<sequence>,<sequence>,..."
+    decimal.precision -> range.procision
+  upd readme
+
+backlog:
+  дополнительные возможности:
+    прочитать книги:
+      decimal
+      отрицательные
+      умножение/деление
+    реализовать:
+      decimal
+      отрицательные
+      умножение/деление
+  mental-mode:
+    в процессе работы отображать stage по одному числу - числа должны маргать
+    как готово вернуть всю строку
+  extra возможности:
+    прочитать книги:
+      квадратные корни, другое?
+  добавить локаль для других языков через переводчик

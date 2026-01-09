@@ -1,0 +1,7 @@
+**/__pycache__/
+**/*.log
+venv/
+
+sounds/**/
+data/*
+config.yml
